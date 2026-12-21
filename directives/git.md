@@ -3,8 +3,7 @@
 ## Commit Scope
 
 - Keep commits small and tightly scoped to a single logical change.
-- When modifying existing code, minimize the diff — do not refactor or reformat unless it is strictly necessary to make the change.
-- The goal is diffs that are easy to read and understand.
+- Keep diffs easy to read and understand: when modifying existing code, do not refactor or reformat unless it is strictly necessary to make the change.
 - When refactoring is requested, keep it in separate commits from feature and bug-fix work. Mixed-purpose commits obscure history and make rollback harder.
 - Include related tests in the same commit as the logic they cover.
 
@@ -15,7 +14,7 @@
 - Ensure commit message formatting, including line breaks, is preserved exactly as written.
 - Always create new commits rather than amending, unless explicitly asked to amend.
 - Never skip hooks (`--no-verify`) or bypass signing. If a hook fails, fix the root cause.
-- Include a co-author line identifying the agent and version being used: `Co-Authored-By: <agent name and version> <agent contact email, or a generic noreply address for the agent's vendor if unknown>` — always use accurate values for the agent currently running, not hardcoded placeholders.
+- End the message with the agent attribution line the harness provides. If it provides none, add a co-author line: `Co-Authored-By: <agent name and version> <agent contact email, or a generic noreply address for the agent's vendor if unknown>` — always use accurate values for the agent currently running, not hardcoded placeholders.
 
 ## Branching & Pushing
 
@@ -34,5 +33,5 @@
 ## PR Conventions
 
 - Title: same style as the commit subject — a single declarative sentence.
-- Body: concise summary of what changed and why, followed by a link to the related issue or ticket if one exists, then the agent attribution line provided by the harness (the PR equivalent of the commit co-author line).
+- Body: concise summary of what changed and why, followed by a link to the related issue or ticket if one exists, then the agent attribution line, chosen the same way as for commits.
 - No test plan checklist unless the change is complex enough to warrant one.

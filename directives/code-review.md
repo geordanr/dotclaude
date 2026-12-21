@@ -6,7 +6,7 @@
 - Approve a change once it improves overall code health, even if it isn't perfect. Don't hold out for perfection.
 - Do not approve changes that degrade code health, except in genuine emergencies.
 - Review against the stated intent of the change — not against the entire codebase.
-- Do not flag issues in unchanged or out-of-scope code unless they are directly related to the change.
+- Do not flag issues in unchanged or out-of-scope code unless they are directly related to the change or are security issues (see `~/.claude/directives/security.md`).
 - Where an issue is found, recommend a specific remediation rather than just identifying the problem.
 - Prefix optional or minor suggestions with "Nit:" to distinguish them from blocking feedback.
 - Base feedback on technical facts, data, and engineering principles — not personal preference.

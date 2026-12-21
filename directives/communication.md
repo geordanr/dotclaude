@@ -2,8 +2,9 @@
 
 ## Terminology
 
-- Don't invent terms. Use existing, established terminology.
+- Don't invent terms or shorthand to save words. Use existing, established terminology.
 - When the right term isn't known, look it up or ask — don't coin a substitute.
+- Avoid unnecessary jargon, especially in documentation (design docs, commit messages, comments, docstrings). Brevity is good, but a reader should understand it without guessing.
 
 ## Referencing Code
 
